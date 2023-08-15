@@ -1,0 +1,1 @@
+- [Map Naming Convention](https://softwareas.com/naming-conventions-for-key-value-maps/)
